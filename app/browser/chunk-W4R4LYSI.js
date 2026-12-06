@@ -1,0 +1,1 @@
+import{a as i}from"./chunk-O22D5V3M.js";import{d as o}from"./chunk-ABQ4KMN5.js";import{ja as e}from"./chunk-TE3T3KIF.js";var g=(n,s)=>{let t=e(i),r=e(o);return t.isLoggedIn()||r.navigate(["/login"]),t.isLoggedIn()},d=(n,s)=>{let t=e(i),r=e(o);return t.isLoggedIn()||r.navigate(["/login"]),t.isAdmin()};export{g as a,d as b};
